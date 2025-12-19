@@ -1,0 +1,5 @@
+services:
+  webserver:
+    image: ghcr.io/iqbalahmadghazali/nginx-iqbal51
+    ports:
+      - "8080:80"
